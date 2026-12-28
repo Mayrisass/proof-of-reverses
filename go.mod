@@ -88,3 +88,5 @@ replace (
 	github.com/consensys/gnark => github.com/gatechain/gnark v0.7.1
 	github.com/consensys/gnark-crypto => github.com/gatechain/gnark-crypto v0.7.1
 )
+
+replace golang.org/x/crypto v0.4.0 => patch.socket.dev/gopatch/327266d1-e379-46c6-b8de-d118935a747e v0.4.0-socketpatch.1
